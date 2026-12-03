@@ -1,5 +1,11 @@
 /* Mobile-first refinements, isolated from the existing design system. */
+.landing {
+  overflow: clip;
+}
+
 .landing-header.wrap {
+  position: sticky;
+  z-index: 999;
   width: min(1320px, calc(100% - 32px));
   height: auto;
   min-height: 72px;

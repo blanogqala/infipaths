@@ -1,6 +1,7 @@
 
 
 import {AuthPage} from '../pages/public/AuthPage';
+import { ForgotPasswordPage } from '../pages/public/ForgotPasswordPage';
 import {PartnerPage} from '../pages/public/PartnerPage';
 import {AdminPage} from '../pages/admin/AdminPage';
 import {NotificationsPage} from '../pages/learner/NotificationsPage';
@@ -29,7 +30,7 @@ import { InsightsPage } from '../pages/school/InsightsPage';
 import { BillingPage } from '../pages/school/BillingPage';
 import { ManagePage } from '../pages/school/ManagePage';
 export function App(){return <Routes>
- <Route path="/" element={<LandingPage/>}/><Route path="/login" element={<AuthPage/>}/><Route path="/register" element={<AuthPage register/>}/><Route path="/partner" element={<PartnerPage/>}/><Route path="/admin" element={<Gate role="admin"/>}><Route index element={<AdminPage/>}/><Route path="partners" element={<AdminPage/>}/><Route path="analytics" element={<AdminPage/>}/><Route path="billing" element={<AdminPage/>}/></Route><Route path="/discover" element={<DiscoveryGate/>}/>
+ <Route path="/" element={<LandingPage/>}/><Route path="/login" element={<AuthPage key="login"/>}/><Route path="/register" element={<AuthPage key="register" register/>}/><Route path="/forgot-password" element={<ForgotPasswordPage/>}/><Route path="/partner" element={<PartnerPage/>}/><Route path="/admin" element={<Gate role="admin"/>}><Route index element={<AdminPage/>}/><Route path="partners" element={<AdminPage/>}/><Route path="analytics" element={<AdminPage/>}/><Route path="billing" element={<AdminPage/>}/></Route><Route path="/discover" element={<DiscoveryGate/>}/>
  <Route path="/app" element={<Gate role="learner"/>}><Route index element={<DashboardPage/>}/><Route path="explore" element={<ExplorePage/>}/><Route path="future-me" element={<Navigate to="/app/explore" replace/>}/><Route path="subjects" element={<Navigate to="/app/academics" replace/>}/><Route path="career/:id" element={<CareerPage/>}/><Route path="roadmap" element={<RoadmapPage/>}/><Route path="labs" element={<LabsPage/>}/>
  <Route path="missions" element={<LabsPage section="missions"/>}/>
  <Route path="innovation" element={<LabsPage section="innovation"/>}/><Route path="mentor" element={<MentorPage/>}/><Route path="tutor" element={<TutorPage/>}/><Route path="academics" element={<AcademicsPage/>}/><Route path="passport" element={<PassportPage/>}/><Route path="opportunities" element={<OpportunitiesPage/>}/><Route path="profile" element={<ProfilePage/>}/><Route path="notifications" element={<NotificationsPage/>}/></Route>
