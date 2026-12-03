@@ -79,3 +79,79 @@
   .auth-cloud-panel .field-label { margin-top: 14px; }
   .auth-cloud-panel .auth-submit { white-space: normal; }
 }
+
+/* Detailed artwork extracted from the approved authentication concept.
+   The original vector is a fallback until the WebP assets are installed. */
+.auth-cloud-page {
+  padding: 52px 20px 36px;
+  background-color: #fae7eb;
+  background-image: url('/images/auth-career-clouds-real.webp'), url('/images/auth-career-clouds.svg');
+  background-position: center, center;
+  background-size: 100% 100%, 100% 100%;
+  background-repeat: no-repeat;
+}
+.auth-cloud-art {
+  display: none;
+}
+.auth-back {
+  z-index: 2;
+  top: 12px;
+}
+.auth-cloud-panel {
+  width: min(100%, 550px);
+  position: relative;
+  z-index: 1;
+  padding: clamp(24px, 2.8vw, 36px);
+  border-radius: 28px;
+  box-shadow: 0 16px 55px #68020f22;
+}
+@media (min-width: 901px) {
+  .auth-cloud-panel {
+    width: min(39vw, 590px);
+  }
+}
+@media (max-width: 900px) {
+  .auth-cloud-page {
+    align-content: center;
+    padding: 58px 14px 20px;
+    background-image: linear-gradient(155deg, #fcf1f5, #f8dce4);
+    gap: 0;
+  }
+  .auth-cloud-art {
+    display: block;
+    position: static;
+    z-index: auto;
+    width: min(100%, 570px);
+    aspect-ratio: 960 / 310;
+    background: url('/images/auth-clouds-mobile-1.webp') center / contain no-repeat;
+    opacity: 1;
+  }
+  .auth-cloud-page::after {
+    content: '';
+    width: min(100%, 570px);
+    aspect-ratio: 960 / 310;
+    background: url('/images/auth-clouds-mobile-2.webp') center / contain no-repeat;
+    pointer-events: none;
+  }
+  .auth-cloud-panel {
+    width: min(100%, 530px);
+    margin-block: -5px;
+  }
+}
+@media (max-width: 600px) {
+  .auth-cloud-page {
+    padding: 52px 12px 12px;
+    align-content: start;
+  }
+  .auth-back {
+    top: 10px;
+    right: 12px;
+  }
+  .auth-cloud-panel {
+    padding: 22px 18px;
+    border-radius: 22px;
+  }
+  .auth-cloud-panel > .brand {
+    max-width: 170px;
+  }
+}
